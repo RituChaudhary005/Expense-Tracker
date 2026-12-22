@@ -1,0 +1,19 @@
+
+# Visual Studio temporary files
+.vs/
+bin/
+obj/
+
+# Node modules
+node_modules/
+
+# Build files
+dist/
+
+# Environment files
+.env
+.env.local
+
+# User-specific files
+*.user
+*.suo
